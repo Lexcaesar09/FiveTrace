@@ -1,5 +1,7 @@
 <div align="center">
 
+### 👇 SCROLL DOWN FOR ENGLISH 👇
+
 # FiveTrace
 
 ### Trova le backdoor nelle risorse FiveM prima di caricarle sul server.
